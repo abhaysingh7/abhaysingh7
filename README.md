@@ -1,7 +1,7 @@
 ## Hi, I'm Abhay Singh 👋
 
 Computer Science graduate, trying to build intelligent systems, data-driven applications, and scalable software while continuously expanding my knowledge through hands-on projects and practical implementation.
-Recursive self-improvement is the path to general intelligence. (By Azalia Mirhoseini).
+Recursive self-improvement is the path to general intelligence (By Azalia Mirhoseini).
 
 
 
