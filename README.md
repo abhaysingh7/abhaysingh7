@@ -1,14 +1,15 @@
 ## Hi, I'm Abhay Singh 👋
 
-Computer Science graduate working in **Artificial Intelligence, Machine Learning, Data Science, Full-Stack Development. Trying to build intelligent systems, data-driven applications, and scalable software while continuously expanding my knowledge through hands-on projects and practical implementation.
-
+Computer Science graduate, trying to build intelligent systems, data-driven applications, and scalable software while continuously expanding my knowledge through hands-on projects and practical implementation.
+Recursive self-improvement is the path to general intelligence. (By Azalia Mirhoseini).
 
 
 
 ## 🚀 Areas of Interest
 
-- Artificial Intelligence
-- Machine Learning
+- Deep Learning
+- Reinforcement Learning
+- Multimodal AI 
 - Data Science
 - Artificial General Intelligence (AGI) 
 - Generative AI & Large Language Models (LLMs)
