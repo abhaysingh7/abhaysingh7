@@ -10,7 +10,6 @@ Recursive self-improvement is the path to general intelligence (By Azalia Mirhos
 - Deep Learning
 - Reinforcement Learning
 - Multimodal AI 
-- Data Science
 - Artificial General Intelligence (AGI) 
 - Generative AI & Large Language Models (LLMs)
 - AI Research
